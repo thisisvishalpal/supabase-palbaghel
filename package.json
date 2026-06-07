@@ -1,0 +1,15 @@
+{
+  "name": "supabase-palbaghel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Supabase/Postgres schema and migrations for the Palbaghel community app.",
+  "scripts": {
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "db:push": "supabase db push",
+    "db:pull": "supabase db pull",
+    "types": "supabase gen types typescript --local > types/supabase.ts"
+  },
+  "devDependencies": {}
+}

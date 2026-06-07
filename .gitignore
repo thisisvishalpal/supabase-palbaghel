@@ -1,0 +1,19 @@
+# Supabase
+.branches
+.temp
+.env
+.env.*
+!.env.example
+
+# OS / editors
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Node/package managers
+node_modules
+.pnpm-store
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
