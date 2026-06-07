@@ -6,7 +6,7 @@ Supabase/Postgres setup for the Palbaghel community app.
 
 - Supabase project config in `supabase/config.toml`
 - Initial Postgres schema migration for profiles, posts, comments, likes, shares, connections, and notifications
-- Row Level Security policies for authenticated app usage
+- Row Level Security policies for authenticated app usage, including first-time profile completion
 - Storage bucket setup for post images and profile avatars
 - Seed data for local development
 - Type generation script placeholder
@@ -56,4 +56,4 @@ npm run types
 3. Run `supabase db push` to apply migrations remotely.
 4. Generate types with `npm run types`.
 5. Add Supabase URL and anon key to the frontend environment.
-6. Decide whether auth remains custom backend auth or moves to Supabase Auth.
+6. Use Supabase Auth as the app auth source of truth.
